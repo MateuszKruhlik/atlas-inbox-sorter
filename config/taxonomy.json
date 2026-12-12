@@ -1,0 +1,59 @@
+{
+  "version": "design-references/v1",
+  "collections": {
+    "inbox": "Inbox",
+    "references": "References",
+    "knowledge": "Learning and tools",
+    "review": "Needs review"
+  },
+  "views": {
+    "Hardware": "hardware",
+    "Mobile apps": "mobile-app",
+    "Web apps": "web-app",
+    "Websites": "website",
+    "Typography": "typography",
+    "Layout": "layout",
+    "Motion": "motion"
+  },
+  "groups": {
+    "Subjects": ["hardware", "ui", "ux", "graphic-design", "branding", "architecture"],
+    "Platform": ["mobile-app", "web-app", "website", "desktop-app"],
+    "Details": ["typography", "layout", "motion", "color", "data-viz", "texture", "illustration", "3d", "photography"],
+    "Knowledge": ["learning", "tutorial", "ai-tools"],
+    "Review": ["review"]
+  },
+  "exclusive_groups": ["Platform"],
+  "implications": {
+    "mobile-app": ["ui"],
+    "web-app": ["ui"],
+    "website": ["ui"],
+    "desktop-app": ["ui"],
+    "tutorial": ["learning"]
+  },
+  "review_tag": "review",
+  "definitions": {
+    "hardware": "An object, control, material or physical interaction worth studying.",
+    "ui": "A digital interface or screen.",
+    "ux": "A decision about how someone uses a product.",
+    "graphic-design": "Composition in a graphic artifact such as a poster.",
+    "branding": "Visual identity across one or more touchpoints.",
+    "architecture": "A spatial or architectural reference.",
+    "mobile-app": "A phone or tablet application. A device mockup alone is insufficient.",
+    "web-app": "A task or tool used in the browser.",
+    "website": "A site presenting information, a product or a portfolio.",
+    "desktop-app": "An application designed for a desktop operating system.",
+    "typography": "Type choice, lettering or a deliberate typographic hierarchy.",
+    "layout": "A useful grid, alignment, spacing or arrangement of content.",
+    "motion": "A transition, interaction or animation worth replaying.",
+    "color": "A palette or a specific use of color.",
+    "data-viz": "Data represented visually.",
+    "texture": "Surface quality, grain or a material finish.",
+    "illustration": "Drawn imagery or illustrative style.",
+    "3d": "A modeled object, scene or render.",
+    "photography": "A photographic reference.",
+    "learning": "Material to study or revisit.",
+    "tutorial": "Instructions for doing something.",
+    "ai-tools": "An AI tool or an example of its use.",
+    "review": "I need to make the decision myself."
+  }
+}

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="418" viewBox="0 0 1200 418" role="img" aria-labelledby="title description">
+  <title id="title">Three saved links, one clip in Motion</title>
+  <desc id="description">Each of the three example links keeps a different note. They all point to the same animation, represented by an illustrated postage stamp.</desc>
+  <defs>
+    <g id="link" fill="none" stroke="#38526d" stroke-width="2.8" stroke-linecap="round">
+      <path d="M12 20l8-8M11 12l-4 4a7 7 0 0 0 10 10l4-4M21 20l4-4A7 7 0 0 0 15 6l-4 4"/>
+    </g>
+    <g id="perforation">
+      <path d="M0 0H224" stroke="#fffdf4" fill="none" stroke-width="12" stroke-dasharray="8 8"/>
+    </g>
+    <g id="ridge" fill="none" stroke="#bce0da" stroke-width="1.5">
+      <path d="M0 0q28 -8 52 1t55 1t58 0t45 -1"/>
+    </g>
+    <clipPath id="window">
+      <rect x="14" y="14" width="196" height="196" rx="1"/>
+    </clipPath>
+    <g id="stamp">
+      <rect width="224" height="224" fill="#fffdf4"/>
+      <use xlink:href="#perforation"/>
+      <use xlink:href="#perforation" transform="translate(224 0) rotate(90)"/>
+      <use xlink:href="#perforation" transform="translate(224 224) rotate(180)"/>
+      <use xlink:href="#perforation" transform="translate(0 224) rotate(-90)"/>
+      <g clip-path="url(#window)">
+        <path fill="#f3d9ae" d="M14 14h196v196H14z"/>
+        <circle cx="142" cy="85" r="44" fill="#ef5628"/>
+        <path fill="#6ba6a2" d="M2 91L53 72l38 40 42-16 30 25 48-38v144H0"/>
+        <path fill="#265d70" d="M0 55l66 69 44-27 56 48 48-26 8 106H0"/>
+        <path fill="#18384a" d="M0 94l70 36 37-18 17 20 24 11 76-25v99H0"/>
+        <path fill="#fcdeb0" d="M74 144h82l-19 6-29 1 36 7-14 3-37-4 6 6 36 6-46 17-64 18 62-34-3-7-21-9 37-4z"/>
+        <use xlink:href="#ridge" x="6" y="154"/>
+        <use xlink:href="#ridge" x="16" y="164"/>
+        <use xlink:href="#ridge" x="2" y="175"/>
+        <use xlink:href="#ridge" x="14" y="185"/>
+        <use xlink:href="#ridge" x="6" y="195"/>
+        <use xlink:href="#ridge" x="18" y="205"/>
+        <path stroke="#18384a" stroke-width="3" stroke-linecap="round" fill="none"
+              d="M42 53q9 -1 16 7 5-11 13-13M75 41q6 0 10 4 3-6 7-7"/>
+      </g>
+      <rect x="14" y="14" width="196" height="196" fill="none" stroke="#18384a" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="416" rx="22" fill="#f3f1ea" stroke="#dddcd3" stroke-width="2"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#182f42">
+    <g font-size="31" font-weight="600" letter-spacing="-.65">
+      <text x="66" y="75">3 links in my library</text>
+      <text x="838" y="75">1 clip in Motion</text>
+    </g>
+    <path d="M66 103H510M66 191H510M66 279H510M66 367H510" stroke="#cfcfc3" stroke-width="1.4"/>
+    <use xlink:href="#link" x="66" y="131"/>
+    <use xlink:href="#link" x="66" y="219"/>
+    <use xlink:href="#link" x="66" y="307"/>
+    <g font-size="26" letter-spacing="-.35">
+      <text x="122" y="156">How the cover opens</text>
+      <text x="122" y="244">The timing of the reveal</text>
+      <text x="122" y="332">How the stamps fan out</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#cc502b" stroke-width="3">
+    <path d="M518 147H555C644 147 611 235 703 235H788"/>
+    <path d="M518 235H711M518 323H555C644 323 611 235 703 235"/>
+    <path d="M775 224L788 235 775 246" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#cc502b">
+    <circle cx="518" cy="147" r="5"/><circle cx="518" cy="235" r="5"/><circle cx="518" cy="323" r="5"/>
+  </g>
+  <g transform="translate(844 121) rotate(-7 112 112)">
+    <rect x="0" y="6" width="227" height="224" rx="3" fill="#1e2936" opacity=".11"/>
+    <use xlink:href="#stamp"/>
+  </g>
+  <g fill="none" stroke="#182f42" stroke-width="3.5" opacity=".6">
+    <path d="M1026 277q24-18 63-4t63-6m-124 24q24-18 63-4t63-6m-124 24q24-18 63-4t63-6"/>
+  </g>
+  <circle cx="956" cy="233" r="32" fill="#fffdf4"/>
+  <path d="M948 218Q946 217 946 220V246Q946 249 949 248L971 235Q974 233 971 231Z" fill="#182f42"/>
+</svg>
