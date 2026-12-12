@@ -34,6 +34,8 @@ receipts/
 *.heic
 *.webp
 *.png
+# Desktop shortcut artwork shared by both READMEs and the guides.
+!/docs/atlas-inbox-sorter.png
 # Four original synthetic inputs for the SwiftUI demo. Keep user media ignored.
 !/mac/Onboarding/Artwork/Photos/dial.png
 !/mac/Onboarding/Artwork/Photos/cover.png

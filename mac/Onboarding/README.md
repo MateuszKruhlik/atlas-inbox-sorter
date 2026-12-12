@@ -1,4 +1,4 @@
-# Atlas Preview for Mac
+# <img src="../../docs/atlas-inbox-sorter.png" width="56" height="56" align="middle" alt=""> Atlas Preview for Mac
 
 I start with a small question. If I save three posts about the same animation, can I play it once and still find all three notes?
 

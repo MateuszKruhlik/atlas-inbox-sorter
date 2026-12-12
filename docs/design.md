@@ -1,4 +1,4 @@
-# What I wanted to find again
+# <img src="atlas-inbox-sorter.png" width="52" height="52" align="middle" alt=""> What I wanted to find again
 
 At one point I thought I had a thumbnail problem. A few cards in Motion showed me the text of a post. I wanted to play the clip I’d saved it for.
 

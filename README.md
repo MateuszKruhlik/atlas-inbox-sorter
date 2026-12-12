@@ -1,4 +1,4 @@
-# Atlas Inbox Sorter
+# <img src="docs/atlas-inbox-sorter.png" width="80" height="80" align="middle" alt=""> Atlas Inbox Sorter
 
 I built a small shortcut to sort my design references in Atlas for Mac. It finds the images and clips behind saved links, checks what I already have and keeps the original posts and descriptions.
 

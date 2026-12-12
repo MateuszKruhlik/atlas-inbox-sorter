@@ -1,4 +1,4 @@
-# Running Atlas Inbox Sorter
+# <img src="atlas-inbox-sorter.png" width="52" height="52" align="middle" alt=""> Running Atlas Inbox Sorter
 
 The [offline example](../README.md#try-the-stamp-album-example) is the quickest way to try the filing rules. The Mac app is for a library you’ve already organised. It learns from your examples. There are no pretrained personal weights in this repository.
 
