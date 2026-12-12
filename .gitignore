@@ -34,6 +34,11 @@ receipts/
 *.heic
 *.webp
 *.png
+# Four original synthetic inputs for the SwiftUI demo. Keep user media ignored.
+!/mac/Onboarding/Artwork/Photos/dial.png
+!/mac/Onboarding/Artwork/Photos/cover.png
+!/mac/Onboarding/Artwork/Photos/object.png
+!/mac/Onboarding/Artwork/Photos/type.png
 *.icns
 *.iconset/
 

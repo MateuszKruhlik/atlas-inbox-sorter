@@ -30,6 +30,12 @@ This runs the sorter twice on a simulated library. It keeps all three links and 
 
 The illustration and notes above are examples. The script uses invented posts and a text stand-in for the clip. It works offline without Atlas, a model or an account.
 
+## Try the native preview on a Mac
+
+I wanted to see what would happen to each link before I let the shortcut touch my library. The [SwiftUI preview](mac/Onboarding/README.md) lets you play the stamp animation and try twelve fictional cards. Give a category a name and, if it helps, describe what belongs there. I use “Parowanie urządzeń” to collect examples of how a phone connects to a device for the first time.
+
+You can also preview suggestions from titles and tags in your own Atlas Inbox. This view is read-only. The preview is in Polish and runs on macOS 26 or later.
+
 ## On my Mac
 
 I save things to Inbox and double-click the shortcut when I’m ready. The sorter can fetch media from public links. It reads images, text and video frames locally and sends uncertain items to **Needs review**. Nothing runs between clicks.
